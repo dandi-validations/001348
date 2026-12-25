@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 14072
+By severity:
+  ERROR: 5004
+  WARNING: 8512
+  INFO: 556
+By validator:
+  nwbinspector: 8512
+  pynwb: 5004
+  dandi: 556
+By standard:
+  N/A: 8512
+  NWB: 5004
+  DANDI-LAYOUT: 556
